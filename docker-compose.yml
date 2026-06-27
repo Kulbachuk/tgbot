@@ -1,0 +1,10 @@
+services:
+  telegram_bot:
+    build: .
+    container_name: server_monitor_bot
+    restart: unless-stopped
+    pid: "host"
+    environment:
+      - BOT_TOKEN=8934829661:AAH3D_R8qJUgiVoP6lzQIf5EeFQ1UN0RJb8
+    volumes:
+      - /:/host_root:ro
