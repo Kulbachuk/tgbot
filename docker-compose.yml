@@ -5,6 +5,6 @@ services:
     restart: unless-stopped
     pid: "host"
     environment:
-      - BOT_TOKEN=8934829661:AAH3D_R8qJUgiVoP6lzQIf5EeFQ1UN0RJb8
+      - BOT_TOKEN=${BOT_TOKEN}
     volumes:
       - /:/host_root:ro
